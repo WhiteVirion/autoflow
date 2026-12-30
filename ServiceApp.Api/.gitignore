@@ -1,0 +1,13 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Local API database
+*.db
+*.db-shm
+*.db-wal
+
+# IDE/user files
+.vs/
+*.user
+*.suo
